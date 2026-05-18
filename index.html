@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#050000" />
+  <meta name="description" content="М'ясо від Кума — BBQ зі смокера у Стрию. Преміальний мобільний сайт-візитка з меню, історією Максима та кнопкою дзвінка." />
+  <title>М'ясо від Кума | Стрий BBQ</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <div class="phone-site">
+    <div class="preloader" aria-hidden="true">
+      <div class="preloader__logo">
+        <img src="assets/prozoro_logo.png" alt="" />
+      </div>
+      <div class="preloader__bar"><span></span></div>
+      <p>Розпалюємо смокер...</p>
+    </div>
+
+    <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+    <header class="mobile-header" id="top">
+      <a href="#hero" class="brand" aria-label="М'ясо від Кума — на головну">
+        <img src="assets/prozoro_logo.png" alt="Логотип М'ясо від Кума" />
+        <span>
+          <b>М'ясо від Кума</b>
+          <small>Стрий BBQ</small>
+        </span>
+      </a>
+
+      <button class="menu-btn" type="button" aria-label="Відкрити меню" aria-expanded="false">
+        <i></i><i></i><i></i>
+      </button>
+    </header>
+
+    <nav class="drawer" aria-label="Мобільне меню">
+      <a href="#story">Історія</a>
+      <a href="#smoker">Смокер</a>
+      <a href="#menu">Меню</a>
+      <a href="#atmosphere">Атмосфера</a>
+      <a href="#contacts">Контакти</a>
+      <a class="drawer__call" href="tel:+380979008422">Подзвонити Куму</a>
+    </nav>
+
+    <main>
+      <section class="hero section" id="hero">
+        <div class="hero__backlight" aria-hidden="true"></div>
+        <div class="spark-field" id="sparkField" aria-hidden="true"></div>
+
+        <div class="hero__badge reveal" data-reveal>
+          <span>🔥 BBQ зі смокера</span>
+          <span>Стрий</span>
+        </div>
+
+        <div class="logo-stage reveal" data-reveal>
+          <div class="fire-ring" aria-hidden="true"></div>
+          <img class="hero-logo tilt-card" src="assets/prozoro_logo.png" alt="М'ясо від Кума Стрий BBQ" />
+          <div class="smoke smoke--a" aria-hidden="true"></div>
+          <div class="smoke smoke--b" aria-hidden="true"></div>
+        </div>
+
+        <p class="overline reveal" data-reveal>Кум · м'ясо · дим · вогонь</p>
+        <h1 class="hero-title reveal" data-reveal>
+          М'ясо, яке має <span id="typeWord">характер</span>.
+        </h1>
+        <p class="hero-text reveal" data-reveal>
+          Преміальний BBQ-смак у Стрию: м'ясо готується у великій бочці-смокері, повільно вбирає дим і подається гарячим, соковитим та по-кумівськи щедрим.
+        </p>
+
+        <div class="hero-actions reveal" data-reveal>
+          <a class="btn btn--fire magnetic" href="tel:+380979008422">
+            <span>Подзвонити</span>
+            <small>097 900 84 22</small>
+          </a>
+          <a class="btn btn--glass magnetic" href="#menu">Дивитись меню</a>
+        </div>
+
+        <div class="quick-cards reveal" data-reveal>
+          <article>
+            <strong data-counter="100">0</strong><span>г формат</span>
+          </article>
+          <article>
+            <strong data-counter="10">0</strong><span>позицій меню</span>
+          </article>
+          <article>
+            <strong>BBQ</strong><span>димний стиль</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="story section" id="story">
+        <div class="section-head reveal" data-reveal>
+          <p class="overline">Історія майстра</p>
+          <h2>Кум готує не просто м'ясо — він робить маленьке BBQ-шоу.</h2>
+        </div>
+
+        <div class="story-card premium-card reveal tilt-card" data-reveal>
+          <div class="story-card__mark">01</div>
+          <h3>Спочатку — правильний шматок</h3>
+          <p>
+            Кум обирає м'ясо так, ніби готує для своїх. Важливі не тільки розмір і вигляд, а й те, як шматок поводитиметься у диму: чи збереже соковитість, чи дасть красиву скоринку, чи розкриє аромат.
+          </p>
+        </div>
+
+        <div class="story-card premium-card reveal tilt-card" data-reveal>
+          <div class="story-card__mark">02</div>
+          <h3>Маринад має дозріти</h3>
+          <p>
+            Тут немає поспіху. Спеції, сіль, жар і час працюють разом. М'ясо відпочиває, набирає смаку, а потім потрапляє у смокер, де починається головна магія.
+          </p>
+        </div>
+
+        <div class="story-card premium-card reveal tilt-card" data-reveal>
+          <div class="story-card__mark">03</div>
+          <h3>Смокер робить характер</h3>
+          <p>
+            Велика бочка повільно тримає жар, дим огортає м'ясо, а Кум контролює температуру, час і момент, коли треба зняти саме ту ідеальну партію.
+          </p>
+        </div>
+      </section>
+
+      <section class="smoker section" id="smoker">
+        <div class="section-head reveal" data-reveal>
+          <p class="overline">Фірмовий процес</p>
+          <h2>Смокер — серце цього смаку.</h2>
+        </div>
+
+        <div class="smoker-device reveal" data-reveal>
+          <div class="barrel" aria-hidden="true">
+            <span class="barrel__lid"></span>
+            <span class="barrel__fire"></span>
+            <span class="barrel__smoke"></span>
+          </div>
+          <p>
+            М'ясо не смажиться нашвидкуруч. Воно томиться, набирає аромат дерева, отримує темну скоринку і м'яку серединку.
+          </p>
+        </div>
+
+        <div class="process-slider reveal" data-reveal>
+          <div class="process-track" id="processTrack">
+            <article class="process-card">
+              <span>01</span>
+              <h3>Маринад</h3>
+              <p>Смак заходить глибше, коли м'ясу дають час.</p>
+            </article>
+            <article class="process-card">
+              <span>02</span>
+              <h3>Дим</h3>
+              <p>Смокер дає той самий аромат, який відчувається ще здалеку.</p>
+            </article>
+            <article class="process-card">
+              <span>03</span>
+              <h3>Скоринка</h3>
+              <p>Глянцева, гаряча, насичена — те, заради чого повертаються.</p>
+            </article>
+          </div>
+          <div class="slider-dots" id="sliderDots" aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <section class="menu section" id="menu">
+        <div class="section-head reveal" data-reveal>
+          <p class="overline">Меню для ознайомлення</p>
+          <h2>Що є у «Кума»</h2>
+          <p class="section-note">Замовлення на сайті немає. Для наявності, бронювання і деталей краще дзвонити напряму.</p>
+        </div>
+
+        <div class="menu-tabs reveal" data-reveal role="tablist" aria-label="Фільтр меню">
+          <button class="tab active" type="button" data-filter="all">Усе</button>
+          <button class="tab" type="button" data-filter="meat">М'ясо</button>
+          <button class="tab" type="button" data-filter="extra">Додаткове</button>
+        </div>
+
+        <div class="menu-board premium-card reveal" data-reveal>
+          <div class="menu-board__top">
+            <span>Позиція</span>
+            <span>за 100 г</span>
+          </div>
+
+          <div class="menu-list" id="menuList">
+            <article class="menu-item" data-category="meat"><span>Шия</span><strong>55 грн</strong></article>
+            <article class="menu-item" data-category="meat"><span>Ребро м'ясне</span><strong>55 грн</strong></article>
+            <article class="menu-item" data-category="meat"><span>Ребро полоска</span><strong>40 грн</strong></article>
+            <article class="menu-item" data-category="meat"><span>Рулька</span><strong>35 грн</strong></article>
+            <article class="menu-item" data-category="meat"><span>Курка</span><strong>35 грн</strong></article>
+            <article class="menu-item" data-category="extra"><span>Ковбаса</span><strong>10 грн</strong></article>
+          </div>
+
+          <button class="random-pick" type="button" id="randomPick">Що взяти сьогодні?</button>
+          <p class="pick-result" id="pickResult" aria-live="polite"></p>
+        </div>
+
+      </section>
+
+      <section class="atmosphere section" id="atmosphere">
+        <div class="atmosphere-card reveal tilt-card" data-reveal>
+          <p class="overline">Атмосфера</p>
+          <h2>Запах диму. Живий вогонь. Кумівська щедрість.</h2>
+          <p>
+            Це сайт-вітрина для місця, куди приходять не тільки за їжею, а й за відчуттям: ніби ти біля вогню, де м'ясо готує людина, яка справді любить свою справу.
+          </p>
+          <button class="ignite" type="button" id="igniteBtn">Додати вогню 🔥</button>
+        </div>
+      </section>
+
+      <section class="contacts section" id="contacts">
+        <div class="contact-card premium-card reveal" data-reveal>
+          <p class="overline">Контакти</p>
+          <h2>Хочеш дізнатись, що сьогодні гаряче?</h2>
+          <div class="contact-lines">
+            <a href="tel:+380979008422">
+              <small>Телефон</small>
+              <strong>097 900 84 22</strong>
+            </a>
+            <div>
+              <small>Локація</small>
+              <strong>Стрий, Львівська область</strong>
+            </div>
+            <div>
+              <small>Майстер BBQ</small>
+              <strong>Кум</strong>
+            </div>
+          </div>
+          <a class="btn btn--fire contact-main" href="tel:+380979008422">Подзвонити зараз</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>© <b id="year"></b> М'ясо від Кума</span>
+      <a href="#top">Вгору ↑</a>
+    </footer>
+
+    <div class="bottom-bar" aria-label="Швидкі дії">
+      <a href="#menu">Меню</a>
+      <a class="bottom-bar__call" href="tel:+380979008422">☎ Подзвонити</a>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
